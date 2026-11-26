@@ -1,2 +1,23 @@
-# Patient_Entry_Form
-A simple Hospital Patient Entry System built with HTML, PHP, and MySQL. Allows hospital staff to register patients by entering NID, name, gender, and cause of admission, with patient information stored in a MySQL database.
+# Hospital Patient Entry System
+
+A simple web-based Hospital Patient Entry System developed using **HTML, PHP, and MySQL**. This project allows hospital staff to enter and store patient information in a database through a user-friendly registration form.
+
+### Features
+- Patient NID entry
+- Patient name registration
+- Gender selection
+- Cause of admission
+- Database connectivity using PHP and MySQL
+- Patient information storage
+
+### Technologies Used
+- **Frontend:** HTML
+- **Backend:** PHP
+- **Database:** MySQL
+- **Server:** XAMPP
+
+### Project Objective
+The main objective of this project is to demonstrate basic database connectivity and backend development through a simple hospital patient registration system.
+
+### Project Type
+Academic / Beginner-Level Web Development Project
