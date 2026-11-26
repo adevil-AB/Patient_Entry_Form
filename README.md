@@ -21,3 +21,4 @@ The main objective of this project is to demonstrate basic database connectivity
 
 ### Project Type
 Academic / Beginner-Level Web Development Project
+<img width="1917" height="966" alt="image" src="https://github.com/user-attachments/assets/de0082b6-458d-46f7-861c-230139c83082" />
